@@ -1,18 +1,31 @@
 InoSlice
-Copyright 2026 André Gonçalves da Silva
+Copyright 2026 André Gonçalves da Silva, George Emannuel Guedes de Carvalho,
+Maria Rita de Araújo, Ana Beatriz Alves da Silva, Michel Angelo Constantino
+de Oliveira e Allan Rios Bezerra.
 
-Desenvolvido por André Gonçalves da Silva (https://github.com/andrexgs)
+Desenvolvido na Universidade Católica Dom Bosco (UCDB), Campo Grande/MS, Brasil.
 Repositório original: https://github.com/andrexgs/InoSlice
+
+Autores
+-------
+- André Gonçalves da Silva — idealizador e desenvolvedor principal
+- George Emannuel Guedes de Carvalho — desenvolvimento do back end
+- Maria Rita de Araújo — desenvolvimento do front end
+- Ana Beatriz Alves da Silva — desenvolvimento do front end e identidade visual
+- Michel Angelo Constantino de Oliveira — orientador
+- Allan Rios Bezerra — orientador principal
 
 Este software é licenciado sob a Apache License, Version 2.0 (ver o arquivo
 LICENSE). Conforme a seção 4(d) da licença, qualquer redistribuição ou obra
-derivada deve manter uma cópia deste arquivo NOTICE com a atribuição acima,
-e o crédito "Desenvolvido por André Gonçalves da Silva" não pode ser removido.
+derivada deve incluir uma cópia legível deste arquivo NOTICE, mantendo o aviso
+de copyright, a lista de autores e a referência ao repositório original acima.
 
 -----------------------------------------------------------------------------
-Developed by André Gonçalves da Silva (https://github.com/andrexgs)
+InoSlice — Copyright 2026 the authors listed above.
+Developed at Universidade Católica Dom Bosco (UCDB), Campo Grande/MS, Brazil.
 Original repository: https://github.com/andrexgs/InoSlice
 
 Licensed under the Apache License, Version 2.0. Under section 4(d) of the
 license, any redistribution or derivative work must include a readable copy
-of this NOTICE file, keeping the attribution above.
+of this NOTICE file, keeping the copyright notice, the list of authors and
+the reference to the original repository.

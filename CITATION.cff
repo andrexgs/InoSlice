@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "Se você usar o InoSlice em pesquisas ou publicações, cite-o conforme abaixo."
+type: software
+title: "InoSlice"
+abstract: >-
+  Software que gera automaticamente datasets de classificação de imagens a partir
+  de anotações de detecção de objetos (YOLO e COCO), com margem de contexto,
+  letterbox sem distorção e manifesto de rastreabilidade contra data leakage.
+authors:
+  - given-names: "André"
+    family-names: "Gonçalves da Silva"
+    affiliation: "Universidade Católica Dom Bosco"
+  - given-names: "George Emannuel"
+    family-names: "Guedes de Carvalho"
+    affiliation: "Universidade Católica Dom Bosco"
+  - given-names: "Maria Rita"
+    family-names: "de Araújo"
+    affiliation: "Universidade Católica Dom Bosco"
+  - given-names: "Ana Beatriz"
+    family-names: "Alves da Silva"
+    affiliation: "Universidade Católica Dom Bosco"
+  - given-names: "Michel Angelo"
+    family-names: "Constantino de Oliveira"
+    affiliation: "Universidade Católica Dom Bosco"
+  - given-names: "Allan"
+    family-names: "Rios Bezerra"
+    affiliation: "Universidade Católica Dom Bosco"
+repository-code: "https://github.com/andrexgs/InoSlice"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-11-13"
+keywords:
+  - visão computacional
+  - dataset
+  - classificação de imagens
+  - detecção de objetos
+  - YOLO
+  - COCO

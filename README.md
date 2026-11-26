@@ -98,14 +98,31 @@ main.py      # ponto de entrada (interface ou linha de comando)
 build_exe.py # empacotamento com PyInstaller
 ```
 
+## Autores
+
+Desenvolvido na **Universidade Católica Dom Bosco (UCDB)**, Campo Grande/MS.
+
+| Autor | Contribuição |
+|---|---|
+| André Gonçalves da Silva ([@andrexgs](https://github.com/andrexgs)) | Idealizador e desenvolvedor principal |
+| George Emannuel Guedes de Carvalho | Desenvolvimento do back end |
+| Maria Rita de Araújo | Desenvolvimento do front end |
+| Ana Beatriz Alves da Silva | Desenvolvimento do front end e identidade visual |
+| Michel Angelo Constantino de Oliveira | Orientador |
+| Allan Rios Bezerra | Orientador principal |
+
 ## Licença
 
-Copyright © 2026 **André Gonçalves da Silva** ([@andrexgs](https://github.com/andrexgs)).
+Copyright © 2026 André Gonçalves da Silva, George Emannuel Guedes de Carvalho, Maria Rita de Araújo, Ana Beatriz Alves da Silva, Michel Angelo Constantino de Oliveira e Allan Rios Bezerra.
 
 O InoSlice é software livre, distribuído sob a [Apache License 2.0](LICENSE). Você pode usar, modificar e redistribuir o projeto, inclusive em trabalhos comerciais, desde que:
 
-- mantenha o arquivo [LICENSE](LICENSE) e o aviso de copyright;
-- mantenha o arquivo [NOTICE](NOTICE) com o crédito **"Desenvolvido por André Gonçalves da Silva"**;
+- mantenha o arquivo [LICENSE](LICENSE) e os avisos de copyright;
+- mantenha o arquivo [NOTICE](NOTICE), com a lista de autores e a referência a este repositório;
 - indique as alterações que fizer nos arquivos.
 
-Se usar o InoSlice em um trabalho acadêmico, cite o repositório: <https://github.com/andrexgs/InoSlice>.
+## Como citar
+
+Se usar o InoSlice em pesquisas ou publicações, cite o software. O GitHub gera a referência (APA e BibTeX) pelo botão **Cite this repository**, a partir do arquivo [CITATION.cff](CITATION.cff):
+
+> GONÇALVES DA SILVA, A.; GUEDES DE CARVALHO, G. E.; DE ARAÚJO, M. R.; ALVES DA SILVA, A. B.; CONSTANTINO DE OLIVEIRA, M. A.; RIOS BEZERRA, A. **InoSlice**: geração de datasets de classificação a partir de anotações de detecção. Versão 1.0.0. Campo Grande: Universidade Católica Dom Bosco, 2026. Disponível em: <https://github.com/andrexgs/InoSlice>.

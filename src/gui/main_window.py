@@ -37,7 +37,7 @@ from PySide6.QtWidgets import (
     QFileDialog,
 )
 
-from src import __app_name__, __author__, __url__, __version__
+from src import __app_name__, __author__, __authors__, __institution__, __url__, __version__
 from src.core.exporter import CropHarvester, HarvestProgress, HarvestResult
 from src.core.parsers import AnnotationDataset, load_annotations
 from src.core.processor import ProcessingConfig
@@ -218,10 +218,10 @@ class MainWindow(QMainWindow):
         self.status_msg = QLabel("Pronto")
         hint = QLabel("Ctrl+Enter extrai  ·  ← → navegam na pre-visualizacao")
         self.statusBar().addWidget(self.status_msg, 1)
-        credit = QLabel(f'Desenvolvido por <a href="{__url__}" style="color:{theme.ORANGE_400};'
-                        f'text-decoration:none">{__author__}</a>')
-        credit.setOpenExternalLinks(True)
-        credit.setToolTip(f"{__app_name__} · Apache License 2.0 · {__url__}")
+        credit = QLabel(f'Desenvolvido por <a href="#sobre" style="color:{theme.ORANGE_400};'
+                        f'text-decoration:none">{__author__} e equipe · UCDB</a>')
+        credit.linkActivated.connect(lambda _: self._show_about())
+        credit.setToolTip("Ver todos os autores")
         self.statusBar().addPermanentWidget(hint)
         self.statusBar().addPermanentWidget(credit)
         self.statusBar().setSizeGripEnabled(True)
@@ -261,7 +261,11 @@ class MainWindow(QMainWindow):
         self.open_out_btn = QPushButton("Abrir pasta de saida")
         self.open_out_btn.setObjectName("ghost")
         self.open_out_btn.clicked.connect(self._open_output)
-        for b in (self.logs_btn, self.open_out_btn):
+        self.about_btn = QPushButton("Sobre")
+        self.about_btn.setObjectName("ghost")
+        self.about_btn.setToolTip("Autores, licenca e como citar")
+        self.about_btn.clicked.connect(self._show_about)
+        for b in (self.logs_btn, self.open_out_btn, self.about_btn):
             b.setCursor(Qt.CursorShape.PointingHandCursor)
 
         lay = QHBoxLayout(header)
@@ -271,7 +275,28 @@ class MainWindow(QMainWindow):
         lay.addLayout(titles, 1)
         lay.addWidget(self.open_out_btn)
         lay.addWidget(self.logs_btn)
+        lay.addWidget(self.about_btn)
         return header
+
+    def _show_about(self) -> None:
+        rows = "".join(
+            f"<tr><td style='padding:2px 14px 2px 0'><b>{name}</b></td>"
+            f"<td style='color:{theme.TEXT_MUTED}'>{role}</td></tr>"
+            for name, role in __authors__
+        )
+        box = QMessageBox(self)
+        box.setWindowTitle(f"Sobre o {__app_name__}")
+        box.setTextFormat(Qt.TextFormat.RichText)
+        box.setText(
+            f"<h3>{__app_name__} v{__version__}</h3>"
+            f"<p>Desenvolvido na {__institution__}, Campo Grande/MS.</p>"
+            f"<table>{rows}</table>"
+            f"<p>Software livre sob a <b>Apache License 2.0</b>. Redistribuicoes e obras derivadas "
+            f"devem manter os arquivos LICENSE e NOTICE com o credito aos autores.</p>"
+            f"<p><a style='color:{theme.ORANGE_400}' href='{__url__}'>{__url__}</a></p>"
+        )
+        box.setTextInteractionFlags(Qt.TextInteractionFlag.TextBrowserInteraction)
+        box.exec()
 
     # ------------------------------------------------------------------ sidebar
     def _build_sidebar(self) -> QScrollArea:

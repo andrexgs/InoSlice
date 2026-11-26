@@ -78,6 +78,7 @@ def build_arguments(onefile: bool, windowed: bool, clean: bool) -> list[str]:
         "--add-data", f"{ROOT / 'assets'}{os.pathsep}assets",  # logo usada na janela
         "--add-data", f"{ROOT / 'LICENSE'}{os.pathsep}.",  # licenca e atribuicao junto ao executavel
         "--add-data", f"{ROOT / 'NOTICE'}{os.pathsep}.",
+        "--add-data", f"{ROOT / 'CITATION.cff'}{os.pathsep}.",
         "--onefile" if onefile else "--onedir",
     ]
     if windowed:
